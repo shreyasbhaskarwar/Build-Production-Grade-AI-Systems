@@ -1,0 +1,36 @@
+{
+  "classes": [
+    "engineering",
+    "hr",
+    "security"
+  ],
+  "created_at": "2026-11-12T23:20:15.811556+00:00",
+  "framework": "json-artifact",
+  "model_type": "keyword_intent_classifier",
+  "model_version": "model_v1",
+  "rules": {
+    "engineering": [
+      "gpu",
+      "cooling",
+      "rack",
+      "latency",
+      "inference",
+      "docker"
+    ],
+    "hr": [
+      "pto",
+      "leave",
+      "parental",
+      "benefits",
+      "payroll"
+    ],
+    "security": [
+      "access",
+      "token",
+      "rbac",
+      "injection",
+      "audit",
+      "confidential"
+    ]
+  }
+}

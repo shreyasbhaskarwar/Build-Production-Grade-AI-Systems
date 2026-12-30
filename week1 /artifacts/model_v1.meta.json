@@ -1,0 +1,11 @@
+{
+  "model_version": "model_v1",
+  "artifact_path": "model_v1.json",
+  "sha256": "6c794fe8808bc40d0ad2911a21ec6197bc72397dde284efd1cb570dd64618057",
+  "packaging_path": [
+    "1. train/export in notebook-style script",
+    "2. write versioned serialized artifact + sha256",
+    "3. API loads artifact by version (not ad-hoc weights in route code)",
+    "4. container image copies artifacts/ for deploy"
+  ]
+}
